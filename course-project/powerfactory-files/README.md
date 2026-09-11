@@ -11,5 +11,4 @@ What to do (VERY SIMPLE, one-liner for each member)
 1) Make a copy or branch before you experiment:
    - If you will only tweak a single file, with small changes, add a secondary version number V1.1 --> V1.2
    - If you make a big change to the file, add a new version number V1 --> V2 etc
-2) Save & commit with a clear message like: `pf: iteration-2 — tried different tap settings`.
-anch named `pf/iteration-N` 
+2) Save & commit with a clear message like "added 2 busses" or "tried to fix tap changes and voltage angles"
